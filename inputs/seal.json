@@ -1,0 +1,10 @@
+{
+  "at": "2026-12-08T07:22:04.848418+00:00",
+  "cases": 4116,
+  "evidence_contexts": 343,
+  "cohort_sha256": "0c124869bbc175adf7b4719cab8a2868cf738e14a95e9adf4c0c88b7d3e50982",
+  "protocol_sha256": "4b8ea4bcab78f742f33784ca7b9c1eb3bcf43e01844a0b9d01d00a48f10f6740",
+  "paper_sha256": "07b639789b3e19dc212b45370f8a9a9fef9ebb9d88d107df2ee86e536e19b84f",
+  "upstream_head": "d2e263582d4a644013f3ca3719f1b7c39850bb1d",
+  "outcomes_examined": false
+}
