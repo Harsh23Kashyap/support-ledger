@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "cases": 4116,
+  "evidence_contexts": 343,
+  "numeric_fields": 57624,
+  "all_sets_answers_turns_and_coverage_checked": true,
+  "rankings": {
+    "primary": {
+      "pairs": 172800,
+      "all_counts_changes_and_strata_match": true
+    },
+    "secondary": {
+      "pairs": 123300,
+      "all_counts_changes_and_strata_match": true
+    }
+  },
+  "seconds": 1.7736633750027977,
+  "scope": "Independent masks/Fraction arithmetic and integer pair comparisons; no source adapter or scorer imports"
+}

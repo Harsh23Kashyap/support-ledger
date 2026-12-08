@@ -1,0 +1,37 @@
+[
+  {
+    "foreground": "#30273d",
+    "background": "#fbfaf6",
+    "ratio": 13.555782034625022
+  },
+  {
+    "foreground": "#5a5263",
+    "background": "#fbfaf6",
+    "ratio": 7.125491784049016
+  },
+  {
+    "foreground": "#85432c",
+    "background": "#fbfaf6",
+    "ratio": 7.088511758115378
+  },
+  {
+    "foreground": "#30273d",
+    "background": "#efedf2",
+    "ratio": 12.179851794972942
+  },
+  {
+    "foreground": "#27695d",
+    "background": "#fbfaf6",
+    "ratio": 6.158376893389363
+  },
+  {
+    "foreground": "#ffffff",
+    "background": "#30273d",
+    "ratio": 14.157930290343863
+  },
+  {
+    "foreground": "#30273d",
+    "background": "#e9f0ec",
+    "ratio": 12.229747384388396
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "platform": "macOS-26.6-arm64-arm-64bit-Mach-O",
+  "two_same_environment_replays_byte_identical": true,
+  "originals_preserved": true,
+  "max_original_vs_fresh_numeric_difference": 0,
+  "fresh_outputs_independently_checked": true,
+  "scope": "Same-environment serialization and cross-environment numerical agreement are separate checks"
+}

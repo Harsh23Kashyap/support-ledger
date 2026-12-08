@@ -1,0 +1,7 @@
+# Design
+
+Support Ledger uses a paired accounting layout: each trace has the same horizontal reward scale and aligned evidence measures. Violet represents answer reward, teal reading, ochre search and grey efficiency. Components also have explicit numeric labels and a table, so color is supplementary. The opening states a concrete matched-pair finding, denominator, caveat and jump action. The application makes the changed preference and retained conflict equally accessible.
+
+A horizontal three-view navigation separates pair inspection, full cohort browsing and progressive method/evidence detail. The comparison keeps full-trajectory scores distinct from the viewed prefix of tool observations. Step controls are explicit and preserve focus while evidence updates; no unattended animation runs. The score scale is fixed at 0–2 reward units. The authorial presentation uses fine rules and whitespace without stock imagery or decorative cards.
+
+At phone width, the paired records stack and inputs reflow; horizontally wide tables have labeled scroll regions. Actual screenshots at 1200px and 390px were reviewed. UI/unslop critique rates the three views at least 8/10 for task usefulness, factual specificity, hierarchy and component restraint; this is internal design judgment, not user research. Initial answer-display and recovery-state issues were corrected and rechecked. Measured text palette contrast has a minimum ratio of 6.16:1. Automated incompletes and manual gaps remain explicit in QA.md.

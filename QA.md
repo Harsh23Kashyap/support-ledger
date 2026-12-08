@@ -1,0 +1,11 @@
+# Scoped verification
+
+Chrome inspected all three views at 1200×900 and 390×844; all six measured document widths equal the viewport width. Opening, phone score/evidence and full-view screenshots were inspected. The phone pair records stack and evidence tables remain legible.
+
+Actual controls checked: default362/313; all three reward rules; changed and retained-conflict examples; surfaced-coverage example; previous/next and keyboard Home on step sliders; current-observation details; invalid ID0 and recovery, including cleared aria-invalid; bonus filter336; empty results; reset; show-more80; exact ID search; native pair JSON and filtered CSV. Downloaded pair362/313 under distinct support with viewed steps5/0 was checked against both entire saved inputs/results and all provenance hashes. One-row CSV362 matches saved totals. JSON rendering and atlas use saved data, with displayed differences computed in the browser.
+
+Private fixture routes deliberately produced a saved-shard503, incorrect checksum and initial-index503. Each visible error message and successful retry was observed. Async request tickets prevent stale result replacement; retry retains the original request IDs. Tab from TraceA to TraceB showed a solid3px focus outline. This is a focus sample, not a complete keyboard-only journey.
+
+First and final axe-core4.11 checks are retained privately. Six final checks scoped to header/main/footer report zero violations. Each leaves the arrow glyph's contrast incomplete; the phone cohort also leaves95 clipped horizontal-table cells/buttons incomplete. Sampled text foreground/background ratios were independently computed, minimum6.16:1. Those ratios do not replace a full accessibility audit. Third-party browser extension overlays are excluded from the scoped axe run.
+
+Actual200%browser/text zoom, full keyboard-only journey, spoken screen-reader use and OS reduced-motion preference remain unverified. The zoom shortcut attempt produced no observable zoom change. There is no timed motion; static reduced-motion CSS disables transitions and animations. No user study is claimed. Deployment CI/artifact/Git/local/hosted equality, fresh hosted interactions/export and the first exact-revision performance request must be verified separately before counting publication.

@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "pair": [
+    362,
+    313
+  ],
+  "selected_rule": "distinct-support",
+  "viewed_steps": [
+    5,
+    0
+  ],
+  "all_saved_fields_match": true,
+  "all_provenance_fields_match": true,
+  "csv_rows": 1,
+  "csv_case": 362,
+  "files": [
+    {
+      "name": "support-ledger-362-313-distinct-support.json",
+      "bytes": 6573,
+      "sha256": "518ff9127a40e66dd932eaf2ddacae4f6e2020e6bd367cf9c206b8643b01f938"
+    },
+    {
+      "name": "support-ledger-filtered.csv",
+      "bytes": 176,
+      "sha256": "7d0a7692717481a3dd5ee6680d221820d79a7f583add7996131e66bf470f7c33"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "at": "2026-12-08T07:25:26.420854+00:00",
+  "paper_url": "https://aclanthology.org/2026.findings-emnlp.1226.pdf",
+  "version": "ACL Findings EMNLP2026 venue PDF",
+  "sha256": "07b639789b3e19dc212b45370f8a9a9fef9ebb9d88d107df2ee86e536e19b84f",
+  "physical_pages": 32,
+  "text_lines": 1848,
+  "text_ranges_read": [
+    [
+      1,
+      1848
+    ]
+  ],
+  "all_text_read": true,
+  "all_renders_seen": true,
+  "rendered_pages": 32,
+  "figures_read": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "tables_read": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "appendices_read": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "upstream_head": "d2e263582d4a644013f3ca3719f1b7c39850bb1d",
+  "fully_read_files": [
+    "README.md",
+    "LICENSE",
+    "verl_tool/workers/reward_manager/GRASP/grasp_hybrid_eff.py",
+    "examples/grasp/train/main/slurm_train_3b_a100_2gpu.sh",
+    "examples/grasp/data_preprocess/hotpotqa_main.py",
+    "verl_tool/servers/tools/utils/grasp_retrieval_server.py",
+    "verl_tool/servers/tools/utils/grasp_test_retrieval_server.py"
+  ],
+  "acquired_other_reward_variants_not_read": true,
+  "source_execution": "Exact unchanged source helper AST and original scalar block lines255\u2013289; no tensor/trainer/tokenizer/server/model/index execution",
+  "study_cases": 4116
+}

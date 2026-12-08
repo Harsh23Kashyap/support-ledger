@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "hand_cases": 10,
+  "invalid_contexts_rejected": 7,
+  "planted_corruptions_detected": 10,
+  "clean_replay_byte_identical": true,
+  "fresh_outputs_independently_checked": true,
+  "original_outputs_preserved": true,
+  "seconds": 2.2524645000012242
+}
