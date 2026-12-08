@@ -1,0 +1,514 @@
+{
+  "cases": 4116,
+  "cohort_sha256": "0c124869bbc175adf7b4719cab8a2868cf738e14a95e9adf4c0c88b7d3e50982",
+  "study_sha256": "97a9c119fa897fc0297baa2c9defaf7354b7785f9c996eec4bd7a7126da381e5",
+  "controls_vs_source": {
+    "distinct-support": {
+      "unchanged": 3780,
+      "reduced": 336,
+      "increased": 0
+    },
+    "proportional-support": {
+      "unchanged": 3780,
+      "reduced": 336,
+      "increased": 0
+    }
+  },
+  "primary": {
+    "axis": "gold_read",
+    "matched_pairs": 172800,
+    "outcomes": {
+      "source": {
+        "conflict": 3072,
+        "tie": 0,
+        "prefers_more": 169728
+      },
+      "distinct-support": {
+        "conflict": 2688,
+        "tie": 0,
+        "prefers_more": 170112
+      },
+      "proportional-support": {
+        "conflict": 2688,
+        "tie": 0,
+        "prefers_more": 170112
+      }
+    },
+    "changes": {
+      "distinct-support": {
+        "removed": 384,
+        "introduced": 0,
+        "unchanged_conflict": 2688
+      },
+      "proportional-support": {
+        "removed": 384,
+        "introduced": 0,
+        "unchanged_conflict": 2688
+      }
+    },
+    "strata": {
+      "distractor_reads_low=0,high=0;surfaced_low=0,high=2": {
+        "pairs": 1152,
+        "source_conflicts": 0,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 0
+      },
+      "distractor_reads_low=0,high=0;surfaced_low=1,high=2": {
+        "pairs": 6912,
+        "source_conflicts": 0,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 0
+      },
+      "distractor_reads_low=0,high=0;surfaced_low=2,high=2": {
+        "pairs": 10368,
+        "source_conflicts": 0,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 0
+      },
+      "distractor_reads_low=0,high=1;surfaced_low=0,high=1": {
+        "pairs": 576,
+        "source_conflicts": 0,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 0
+      },
+      "distractor_reads_low=0,high=1;surfaced_low=0,high=2": {
+        "pairs": 1728,
+        "source_conflicts": 0,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 0
+      },
+      "distractor_reads_low=0,high=1;surfaced_low=1,high=1": {
+        "pairs": 3456,
+        "source_conflicts": 0,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 0
+      },
+      "distractor_reads_low=0,high=1;surfaced_low=1,high=2": {
+        "pairs": 15552,
+        "source_conflicts": 384,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 0
+      },
+      "distractor_reads_low=0,high=1;surfaced_low=2,high=1": {
+        "pairs": 5184,
+        "source_conflicts": 0,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 0
+      },
+      "distractor_reads_low=0,high=1;surfaced_low=2,high=2": {
+        "pairs": 31104,
+        "source_conflicts": 2688,
+        "distinct_conflicts": 2688,
+        "proportional_conflicts": 2688
+      },
+      "distractor_reads_low=1,high=0;surfaced_low=0,high=1": {
+        "pairs": 864,
+        "source_conflicts": 0,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 0
+      },
+      "distractor_reads_low=1,high=0;surfaced_low=0,high=2": {
+        "pairs": 2592,
+        "source_conflicts": 0,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 0
+      },
+      "distractor_reads_low=1,high=0;surfaced_low=1,high=1": {
+        "pairs": 5184,
+        "source_conflicts": 0,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 0
+      },
+      "distractor_reads_low=1,high=0;surfaced_low=1,high=2": {
+        "pairs": 23328,
+        "source_conflicts": 0,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 0
+      },
+      "distractor_reads_low=1,high=0;surfaced_low=2,high=1": {
+        "pairs": 7776,
+        "source_conflicts": 0,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 0
+      },
+      "distractor_reads_low=1,high=0;surfaced_low=2,high=2": {
+        "pairs": 46656,
+        "source_conflicts": 0,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 0
+      },
+      "distractor_reads_low=1,high=1;surfaced_low=0,high=2": {
+        "pairs": 648,
+        "source_conflicts": 0,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 0
+      },
+      "distractor_reads_low=1,high=1;surfaced_low=1,high=2": {
+        "pairs": 3888,
+        "source_conflicts": 0,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 0
+      },
+      "distractor_reads_low=1,high=1;surfaced_low=2,high=2": {
+        "pairs": 5832,
+        "source_conflicts": 0,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 0
+      }
+    },
+    "navigation_examples_posthoc": [
+      {
+        "low": 362,
+        "high": 313,
+        "status": {
+          "source": "conflict",
+          "distinct-support": "prefers_more",
+          "proportional-support": "prefers_more"
+        }
+      },
+      {
+        "low": 530,
+        "high": 313,
+        "status": {
+          "source": "conflict",
+          "distinct-support": "prefers_more",
+          "proportional-support": "prefers_more"
+        }
+      },
+      {
+        "low": 842,
+        "high": 313,
+        "status": {
+          "source": "conflict",
+          "distinct-support": "prefers_more",
+          "proportional-support": "prefers_more"
+        }
+      },
+      {
+        "low": 1058,
+        "high": 313,
+        "status": {
+          "source": "conflict",
+          "distinct-support": "prefers_more",
+          "proportional-support": "prefers_more"
+        }
+      },
+      {
+        "low": 2258,
+        "high": 313,
+        "status": {
+          "source": "conflict",
+          "distinct-support": "prefers_more",
+          "proportional-support": "prefers_more"
+        }
+      },
+      {
+        "low": 2546,
+        "high": 313,
+        "status": {
+          "source": "conflict",
+          "distinct-support": "prefers_more",
+          "proportional-support": "prefers_more"
+        }
+      },
+      {
+        "low": 2930,
+        "high": 313,
+        "status": {
+          "source": "conflict",
+          "distinct-support": "prefers_more",
+          "proportional-support": "prefers_more"
+        }
+      },
+      {
+        "low": 3218,
+        "high": 313,
+        "status": {
+          "source": "conflict",
+          "distinct-support": "prefers_more",
+          "proportional-support": "prefers_more"
+        }
+      },
+      {
+        "low": 362,
+        "high": 1465,
+        "status": {
+          "source": "conflict",
+          "distinct-support": "prefers_more",
+          "proportional-support": "prefers_more"
+        }
+      },
+      {
+        "low": 362,
+        "high": 1969,
+        "status": {
+          "source": "conflict",
+          "distinct-support": "prefers_more",
+          "proportional-support": "prefers_more"
+        }
+      },
+      {
+        "low": 362,
+        "high": 2185,
+        "status": {
+          "source": "conflict",
+          "distinct-support": "prefers_more",
+          "proportional-support": "prefers_more"
+        }
+      },
+      {
+        "low": 362,
+        "high": 3433,
+        "status": {
+          "source": "conflict",
+          "distinct-support": "prefers_more",
+          "proportional-support": "prefers_more"
+        }
+      }
+    ]
+  },
+  "secondary": {
+    "axis": "gold_surfaced",
+    "matched_pairs": 123300,
+    "outcomes": {
+      "source": {
+        "conflict": 16944,
+        "tie": 21600,
+        "prefers_more": 84756
+      },
+      "distinct-support": {
+        "conflict": 12960,
+        "tie": 13200,
+        "prefers_more": 97140
+      },
+      "proportional-support": {
+        "conflict": 16560,
+        "tie": 9000,
+        "prefers_more": 97740
+      }
+    },
+    "changes": {
+      "distinct-support": {
+        "removed": 3984,
+        "introduced": 0,
+        "unchanged_conflict": 12960
+      },
+      "proportional-support": {
+        "removed": 384,
+        "introduced": 0,
+        "unchanged_conflict": 16560
+      }
+    },
+    "strata": {
+      "distractor_reads_low=0,high=0;surfaced_low=0,high=1": {
+        "pairs": 1152,
+        "source_conflicts": 0,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 0
+      },
+      "distractor_reads_low=0,high=0;surfaced_low=0,high=2": {
+        "pairs": 2880,
+        "source_conflicts": 0,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 0
+      },
+      "distractor_reads_low=0,high=0;surfaced_low=1,high=2": {
+        "pairs": 38016,
+        "source_conflicts": 2304,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 2304
+      },
+      "distractor_reads_low=0,high=1;surfaced_low=0,high=1": {
+        "pairs": 576,
+        "source_conflicts": 0,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 0
+      },
+      "distractor_reads_low=0,high=1;surfaced_low=0,high=2": {
+        "pairs": 1728,
+        "source_conflicts": 0,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 0
+      },
+      "distractor_reads_low=0,high=1;surfaced_low=1,high=2": {
+        "pairs": 23328,
+        "source_conflicts": 8160,
+        "distinct_conflicts": 7776,
+        "proportional_conflicts": 7776
+      },
+      "distractor_reads_low=1,high=0;surfaced_low=0,high=1": {
+        "pairs": 864,
+        "source_conflicts": 0,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 0
+      },
+      "distractor_reads_low=1,high=0;surfaced_low=0,high=2": {
+        "pairs": 2592,
+        "source_conflicts": 0,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 0
+      },
+      "distractor_reads_low=1,high=0;surfaced_low=1,high=2": {
+        "pairs": 28512,
+        "source_conflicts": 5184,
+        "distinct_conflicts": 5184,
+        "proportional_conflicts": 5184
+      },
+      "distractor_reads_low=1,high=1;surfaced_low=0,high=1": {
+        "pairs": 648,
+        "source_conflicts": 0,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 0
+      },
+      "distractor_reads_low=1,high=1;surfaced_low=0,high=2": {
+        "pairs": 1620,
+        "source_conflicts": 0,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 0
+      },
+      "distractor_reads_low=1,high=1;surfaced_low=1,high=2": {
+        "pairs": 21384,
+        "source_conflicts": 1296,
+        "distinct_conflicts": 0,
+        "proportional_conflicts": 1296
+      }
+    },
+    "navigation_examples_posthoc": [
+      {
+        "low": 1,
+        "high": 349,
+        "status": {
+          "source": "prefers_more",
+          "distinct-support": "tie",
+          "proportional-support": "prefers_more"
+        }
+      },
+      {
+        "low": 1,
+        "high": 517,
+        "status": {
+          "source": "prefers_more",
+          "distinct-support": "tie",
+          "proportional-support": "prefers_more"
+        }
+      },
+      {
+        "low": 1,
+        "high": 829,
+        "status": {
+          "source": "prefers_more",
+          "distinct-support": "tie",
+          "proportional-support": "prefers_more"
+        }
+      },
+      {
+        "low": 1,
+        "high": 1045,
+        "status": {
+          "source": "prefers_more",
+          "distinct-support": "tie",
+          "proportional-support": "prefers_more"
+        }
+      },
+      {
+        "low": 1,
+        "high": 2245,
+        "status": {
+          "source": "prefers_more",
+          "distinct-support": "tie",
+          "proportional-support": "prefers_more"
+        }
+      },
+      {
+        "low": 1,
+        "high": 2533,
+        "status": {
+          "source": "prefers_more",
+          "distinct-support": "tie",
+          "proportional-support": "prefers_more"
+        }
+      },
+      {
+        "low": 1,
+        "high": 2917,
+        "status": {
+          "source": "prefers_more",
+          "distinct-support": "tie",
+          "proportional-support": "prefers_more"
+        }
+      },
+      {
+        "low": 1,
+        "high": 3205,
+        "status": {
+          "source": "prefers_more",
+          "distinct-support": "tie",
+          "proportional-support": "prefers_more"
+        }
+      },
+      {
+        "low": 349,
+        "high": 61,
+        "status": {
+          "source": "conflict",
+          "distinct-support": "tie",
+          "proportional-support": "conflict"
+        }
+      },
+      {
+        "low": 517,
+        "high": 61,
+        "status": {
+          "source": "conflict",
+          "distinct-support": "tie",
+          "proportional-support": "conflict"
+        }
+      },
+      {
+        "low": 829,
+        "high": 61,
+        "status": {
+          "source": "conflict",
+          "distinct-support": "tie",
+          "proportional-support": "conflict"
+        }
+      },
+      {
+        "low": 1045,
+        "high": 61,
+        "status": {
+          "source": "conflict",
+          "distinct-support": "tie",
+          "proportional-support": "conflict"
+        }
+      }
+    ]
+  },
+  "source_extraction": {
+    "source_sha256": "8cbee533e60f7a841011de116c4e8d0247a03e5704c2bcf9e22a3dcae5190378",
+    "functions": [
+      "_normalize",
+      "_compute_f1_score",
+      "_ra_f1_check",
+      "_extract_answer",
+      "_titles_from_read_chunk_calls",
+      "_titles_from_search_obs",
+      "_gold_surfaced_by",
+      "_doc_coverage_f1"
+    ],
+    "constant_names": [
+      "W_R_E",
+      "W_HYBRID",
+      "W_R_EFF",
+      "MAX_TURNS",
+      "RA_GATE",
+      "_READ_CHUNK_TITLE_RE",
+      "_SEARCH_HEADER_RE"
+    ],
+    "original_scalar_lines": [
+      255,
+      289
+    ],
+    "excluded": "Imports of torch/NumPy/verl, class initialization, tensor placement, distributed rollout and logging are not executed; helpers and scalar block are compiled unchanged from pinned source AST"
+  }
+}
